@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PhishTrap</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
+<!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">🔐 PhishTrap</h1>
+    <nav>
+  <a href="index.html">Home |</a>
+  <a href="tips.html">Tips |</a>
+  <a href="about.html">About Us</a>
+</nav>
+
+  </header>
+<main class="scanner-section" id="home">
+  <h2 class="section-title">WELCOME to PhishTrap!!!</h2>
+<br>
+
+<!-- Hacker Images Section -->
+<div class="scammer-images">
+  <img src="hacker1.jpg" alt="Hacker" />
+  <img src="hacker2.jpg" alt="Scammer" />
+  <img src="hacker3.jpeg" alt="Cybersecurity" />
+</div>
+<br>
+
+  <main class="scanner-section" id="home">
+  <h2 class="section-title">Enter a URL to Scan</h2><br><br>
+
+  <!-- ✅ Wrap in a form with the correct ID -->
+  <form id="phishing-form">
+    <input type="text" id="url" placeholder="https://suspicious-site.com" />
+    <button type="submit">SCAN URL 🔍</button><br>
+  </form>
+  <div id="resultBox" class="hidden"></div>
+
+  <div id="result"></div>
+  
+</main>
+
+  <!-- Footer -->
+<footer class="footer">
+  <p>
+    Created by Krrish 💻 | 
+    <a href="https://github.com/KrrishR05" target="_blank">
+      <i class="fab fa-github"></i> GitHub
+    </a> |
+    <a href="https://www.linkedin.com/in/krrish-raj-7818b8336/" target="_blank">
+      <i class="fab fa-linkedin"></i> LinkedIn
+    </a>
+  </p>
+</footer>
+
+  <!-- Spinner -->
+  <div id="spinner" class="spinner hidden"></div>
+
+  <!-- Flashy Warning Modal -->
+  <div id="modal" class="modal hidden">
+  <div id="modal-content" class="modal-content">
+    <!-- Content injected by JS -->
+  </div>
+</div>
+
+  <!-- JS File -->
+  <script src="script.js"></script>
+</body>
+</html>

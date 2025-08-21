@@ -1,0 +1,89 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+:root {
+  --bg-color: #0a0f0a;
+  --primary: #00ff00;
+  --secondary: #1f1f1f;
+  --text: #e0e0e0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--secondary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 0 10px var(--primary);
+}
+
+.logo {
+  font-size: 1.6rem;
+  color: var(--primary);
+  text-shadow: 0 0 5px var(--primary);
+}
+
+nav a {
+  color: var(--text);
+  font-size: larger;
+  margin-left: 1.2rem;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--primary);
+  text-shadow: 0 0 3px var(--primary);
+}
+
+/* Headings & Text */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+  text-shadow: 0 0 5px var(--primary);
+}
+
+p, li {
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+ul {
+  list-style: square;
+  padding-left: 1.2rem;
+}
+
+/* Page Content Box (replacing modal) */
+.page-box {
+  background-color: #000;
+  border: 2px solid var(--primary);
+  padding: 30px 40px;
+  max-width: 800px;
+  margin: 3rem auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px var(--primary);
+}
+
+/* Fade-in effect */
+@keyframes smoothFade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.page-box {
+  animation: smoothFade 0.6s ease-out;
+}
+
