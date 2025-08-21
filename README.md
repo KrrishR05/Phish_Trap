@@ -1,0 +1,1 @@
+PhishTrap is a simple phishing detection website that helps users identify unsafe links. It provides a clean black-green themed UI with result boxes showing whether the input is safe or unsafe . The project is built using HTML, CSS, and JavaScript with a modern, professional design, and integrates the Google Safe Browsing API key for real-time phishing detection.
